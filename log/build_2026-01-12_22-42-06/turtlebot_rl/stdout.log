@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating turtlebot_rl.egg-info
+writing turtlebot_rl.egg-info/PKG-INFO
+writing dependency_links to turtlebot_rl.egg-info/dependency_links.txt
+writing entry points to turtlebot_rl.egg-info/entry_points.txt
+writing requirements to turtlebot_rl.egg-info/requires.txt
+writing top-level names to turtlebot_rl.egg-info/top_level.txt
+writing manifest file 'turtlebot_rl.egg-info/SOURCES.txt'
+reading manifest file 'turtlebot_rl.egg-info/SOURCES.txt'
+writing manifest file 'turtlebot_rl.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/randika/rl_ws/install/turtlebot_rl/lib/python3.10/site-packages/turtlebot-rl.egg-link (link to .)
+Installing train script to /home/randika/rl_ws/install/turtlebot_rl/lib/turtlebot_rl
+
+Installed /home/randika/rl_ws/build/turtlebot_rl
+running symlink_data
+creating /home/randika/rl_ws/install/turtlebot_rl/share/ament_index
+creating /home/randika/rl_ws/install/turtlebot_rl/share/ament_index/resource_index
+creating /home/randika/rl_ws/install/turtlebot_rl/share/ament_index/resource_index/packages
+symbolically linking /home/randika/rl_ws/build/turtlebot_rl/resource/turtlebot_rl -> /home/randika/rl_ws/install/turtlebot_rl/share/ament_index/resource_index/packages
+symbolically linking /home/randika/rl_ws/build/turtlebot_rl/package.xml -> /home/randika/rl_ws/install/turtlebot_rl/share/turtlebot_rl

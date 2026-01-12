@@ -1,0 +1,4 @@
+[console_scripts]
+test = turtlebot_rl.test:main
+train = turtlebot_rl.train:main
+

@@ -1,0 +1,17 @@
+[1.085s] Invoking command in '/home/randika/rl_ws/build/turtlebot_rl': PYTHONPATH=/home/randika/rl_ws/build/turtlebot_rl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/randika/rl_ws/install/turtlebot_rl/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/randika/rl_ws/build/turtlebot_rl/build --no-deps symlink_data
+[1.454s] running develop
+[1.711s] running egg_info
+[1.712s] writing turtlebot_rl.egg-info/PKG-INFO
+[1.713s] writing dependency_links to turtlebot_rl.egg-info/dependency_links.txt
+[1.713s] writing entry points to turtlebot_rl.egg-info/entry_points.txt
+[1.714s] writing requirements to turtlebot_rl.egg-info/requires.txt
+[1.714s] writing top-level names to turtlebot_rl.egg-info/top_level.txt
+[1.718s] reading manifest file 'turtlebot_rl.egg-info/SOURCES.txt'
+[1.720s] writing manifest file 'turtlebot_rl.egg-info/SOURCES.txt'
+[1.722s] running build_ext
+[1.722s] Creating /home/randika/rl_ws/install/turtlebot_rl/lib/python3.10/site-packages/turtlebot-rl.egg-link (link to .)
+[1.723s] Installing train script to /home/randika/rl_ws/install/turtlebot_rl/lib/turtlebot_rl
+[1.723s] 
+[1.724s] Installed /home/randika/rl_ws/build/turtlebot_rl
+[1.724s] running symlink_data
+[1.780s] Invoked command in '/home/randika/rl_ws/build/turtlebot_rl' returned '0': PYTHONPATH=/home/randika/rl_ws/build/turtlebot_rl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/randika/rl_ws/install/turtlebot_rl/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/randika/rl_ws/build/turtlebot_rl/build --no-deps symlink_data
